@@ -1,6 +1,6 @@
 fastapi==0.165.1
 uvicorn[standard]==0.56.0
-SQLAlchemy==2.0.44
+SQLAlchemy==2.1.10
 psycopg[binary]==3.2.13
 python-dotenv==1.2.1
 python-jose==3.5.0
